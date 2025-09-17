@@ -1,0 +1,9 @@
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\obj\Debug\Converterasync.csproj.AssemblyReference.cache
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\obj\Debug\Converterasync.csproj.CoreCompileInputs.cache
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\bin\Debug\files\primer.txt
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\bin\Debug\Converterasync.exe.config
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\bin\Debug\Converterasync.exe
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\bin\Debug\Converterasync.pdb
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\obj\Debug\Converterasync.exe
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\obj\Debug\Converterasync.pdb
+C:\Users\Laptop\source\Projekat2\Converterasync\Converterasync\obj\Debug\Converterasync.exe.config
